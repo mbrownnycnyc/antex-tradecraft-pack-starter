@@ -1,4 +1,15 @@
-# antex-tradecraft-pack-starter
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/antex-white.png">
+    <img alt="ANTEX" src="assets/logo/antex.png" width="110">
+  </picture>
+</p>
+
+<h1 align="center">ANTEX Tradecraft Pack Starter</h1>
+
+<p align="center"><b>Deception tradecraft production line</b> &mdash; threat sources in, MITRE Engage-mapped deception-pack drafts out. A forkable template; it deploys nothing.</p>
+
+---
 
 A forkable template for running an **ANTEX deception tradecraft** production line. Threat sources
 come in; curated, MITRE Engage-mapped **deception packs** go out as reviewed-ready drafts, ready to
@@ -50,3 +61,13 @@ and stay consistent on re-check. Cost-raising containment is GTFO's, out of band
 | `ncsc-ai-gateway-deception` | scheduled | ollieatncsc (NCSC weekly, wk 2026-12-27; harvested via RSS) |
 
 Every pack ships as `Status: draft`. See `docs/CONTRIBUTING.md` before promoting one.
+
+---
+
+## Contributing
+
+Contributions are welcome on GitHub &mdash; open an issue or a pull request. See **[CONTRIB.md](CONTRIB.md)**.
+
+## License
+
+Released under the **[WTFPL](LICENSE)** (Do What The Fuck You Want To Public License, Version 2).
