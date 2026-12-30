@@ -1,0 +1,16 @@
+{
+  "pack": "stix-feed-deception",
+  "framework": "MITRE Engage v1.0",
+  "source": "STIX 2.1 sample bundle (samples/stix-bundle.example.json); replace with a TAXII 2.1 collection",
+  "generated": "2026-12-29",
+  "status": "draft",
+  "note": "Engage activities this pack contributes (partial or full). Activities not listed are 'none' for this pack.",
+  "activities": [
+    { "id": "SAC0004", "name": "Cyber Threat Intelligence", "coverage": "full", "techniques": ["S4"], "mechanism": "intrusion-set goals drive the lure set; interactions feed CTI" },
+    { "id": "SAC0009", "name": "Threat Model", "coverage": "full", "techniques": ["S4"], "mechanism": "actor threat model selects which lures to plant" },
+    { "id": "EAC0002", "name": "Network Monitoring", "coverage": "full", "techniques": ["S1"], "mechanism": "honey DNS and edge indicator-path match log every touch" },
+    { "id": "EAC0005", "name": "Lures", "coverage": "full", "techniques": ["S1", "S2"], "mechanism": "decoy domain and decoy file keyed to STIX indicators" },
+    { "id": "EAC0011", "name": "Pocket Litter", "coverage": "full", "techniques": ["S2"], "mechanism": "decoy file matching observed-data type seeded on the shadow" },
+    { "id": "EAC0023", "name": "Introduced Vulnerabilities", "coverage": "partial", "techniques": ["S3"], "mechanism": "attack-pattern selects a decoy vulnerable surface (e.g. T1190)" }
+  ]
+}

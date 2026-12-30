@@ -1,0 +1,15 @@
+# Weekly harvest schedule (P1). Register with the Morrigan `schedule` skill (cloud scheduled task)
+# or a local cron. One task iterates the enabled `scheduled` rows in sources/registry.yaml.
+# Times are illustrative; offset per source so a run does not fan out to every producer at once.
+schedule:
+  name: antex-tradecraft-weekly-harvest
+  cron: "0 14 * * 1"            # Mondays 14:00 UTC (offset from the ARTREKHA run)
+  skill: tradecraft-scheduled-harvest
+  prompt: >
+    Run tradecraft-scheduled-harvest for the enabled scheduled sources in
+    sources/registry.yaml whose route includes antex. For each new post: triage and route, and where
+    it routes to ANTEX, produce a draft pack (<id>.md + <id>.coverage.json) under packs/ via
+    antex-tradecraft-pack and append a produced ledger entry. Park strategy/no-TTP items with a
+    reason; record fetch-blocked sources with a remedy. Report what was produced, parked or blocked.
+    Do not promote drafts into the product.
+  idempotent: true             # the ledger makes a double-run a no-op

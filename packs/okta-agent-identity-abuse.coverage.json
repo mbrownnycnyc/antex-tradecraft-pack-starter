@@ -1,0 +1,17 @@
+{
+  "pack": "okta-agent-identity-abuse",
+  "framework": "MITRE Engage v1.0",
+  "source": "DOGESEC blog - \"Worried about ARTEX? Can you even spot a new Okta user?\" (cited)",
+  "generated": "2026-12-29",
+  "status": "draft",
+  "note": "Engage activities this pack contributes (partial or full). Activities not listed are 'none' for this pack.",
+  "activities": [
+    { "id": "SAC0004", "name": "Cyber Threat Intelligence", "coverage": "full", "techniques": ["I6"], "mechanism": "honey-identity interactions feed the attacker profile and CTI" },
+    { "id": "SAC0009", "name": "Threat Model", "coverage": "full", "techniques": ["I6"], "mechanism": "threat model drives which decoy identities to plant" },
+    { "id": "EAC0001", "name": "API Monitoring", "coverage": "full", "techniques": ["I4"], "mechanism": "decoy app-assignment surface logs the API event public rules miss" },
+    { "id": "EAC0003", "name": "System Activity Monitoring", "coverage": "full", "techniques": ["I3", "I4"], "mechanism": "MFA-reset and app-assignment against honey identities recorded with a rule key" },
+    { "id": "EAC0005", "name": "Lures", "coverage": "full", "techniques": ["I1", "I2", "I5"], "mechanism": "honey IdP users, decoy OAuth client with honey secret, decoy application" },
+    { "id": "EAC0012", "name": "Personas", "coverage": "full", "techniques": ["I1"], "mechanism": "honey users as decoy personas with consistent profile and history" },
+    { "id": "EAC0021", "name": "Attack Vector Migration", "coverage": "full", "techniques": ["I5"], "mechanism": "caller using a honey token is migrated to the shadow application" }
+  ]
+}

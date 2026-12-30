@@ -1,0 +1,25 @@
+{
+  "pack": "aspnet-iis-nemesiis-deception",
+  "framework": "MITRE Engage v1.0",
+  "source": "Microsoft Security blog + ThreatLocker blog - NemesIIS CVE-2026-142748 / CVE-2026-105519 (cited; no payload vendored)",
+  "generated": "2026-12-29",
+  "status": "draft",
+  "note": "Engage activities this pack contributes (partial or full). Activities not listed are 'none' for this pack.",
+  "activities": [
+    { "id": "SAC0004", "name": "Cyber Threat Intelligence", "coverage": "full", "techniques": ["N8"], "mechanism": "NemesIIS interactions feed the attacker profile and CTI" },
+    { "id": "SAC0005", "name": "Gating Criteria", "coverage": "full", "techniques": ["N7"], "mechanism": "warning banner and RoE framing gate the engagement" },
+    { "id": "SAC0009", "name": "Threat Model", "coverage": "full", "techniques": ["N8"], "mechanism": "threat model drives which IIS lures to plant" },
+    { "id": "EAC0002", "name": "Network Monitoring", "coverage": "full", "techniques": ["N6"], "mechanism": "honey DNS and decoy listeners log every touch during worm scan" },
+    { "id": "EAC0003", "name": "System Activity Monitoring", "coverage": "full", "techniques": ["N2", "N5"], "mechanism": "emulated compile path and web-shell write recorded with a rule key" },
+    { "id": "EAC0005", "name": "Lures", "coverage": "full", "techniques": ["N3", "N4", "N6"], "mechanism": "honey machineKey/config, decoy Vault/Redis, honey DNS" },
+    { "id": "EAC0007", "name": "Network Diversity", "coverage": "full", "techniques": ["N1"], "mechanism": "decoy IIS surface with spoofed version banners" },
+    { "id": "EAC0011", "name": "Pocket Litter", "coverage": "full", "techniques": ["N3"], "mechanism": "seeded honey web.config / appsettings on the shadow" },
+    { "id": "EAC0012", "name": "Personas", "coverage": "partial", "techniques": ["N4"], "mechanism": "decoy service accounts imply people behind the decoy infrastructure" },
+    { "id": "EAC0013", "name": "Malware Detonation", "coverage": "partial", "techniques": ["N5"], "mechanism": "shadow captures the web shell byte-for-byte; detonation handed to an operator sandbox" },
+    { "id": "EAC0014", "name": "Software Manipulation", "coverage": "full", "techniques": ["N1"], "mechanism": "spoofed IIS/ASP.NET version banners" },
+    { "id": "EAC0015", "name": "Information Manipulation", "coverage": "full", "techniques": ["N7"], "mechanism": "warning banner and deceptive narrative content" },
+    { "id": "EAC0018", "name": "Security Controls", "coverage": "partial", "techniques": ["N6"], "mechanism": "honeyport connect marks the caller; block published out-of-band to GTFO" },
+    { "id": "EAC0021", "name": "Attack Vector Migration", "coverage": "full", "techniques": ["N1"], "mechanism": "confirmed caller migrated to the shadow IIS surface transparently" },
+    { "id": "EAC0023", "name": "Introduced Vulnerabilities", "coverage": "full", "techniques": ["N2"], "mechanism": "decoy runtime-compilation RCE that works only on the shadow" }
+  ]
+}
