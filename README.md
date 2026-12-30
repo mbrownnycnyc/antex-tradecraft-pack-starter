@@ -31,6 +31,7 @@ human review -> promote into the product.
     packs/<pack-id>.coverage.json machine-readable Engage contribution
     docs/METHODOLOGY.md          how this maps to the Morrigan skills
     docs/CONTRIBUTING.md         governance: draft-until-reviewed, ASCII, no real values
+    docs/SCHEDULING.md           how to register the weekly/feed schedule (held; not yet registered)
 
 ## The organizing rule (what may become ANTEX deception)
 
@@ -46,6 +47,6 @@ and stay consistent on re-check. Cost-raising containment is GTFO's, out of band
 | `aspnet-iis-nemesiis-deception` | one-shot | Microsoft + ThreatLocker NemesIIS (CVE-2026-142748) |
 | `okta-agent-identity-abuse` | scheduled | DOGESEC blog - agent-driven Okta/identity abuse |
 | `stix-feed-deception` | feed | `samples/stix-bundle.example.json` |
-| `ncsc-cyberdefense-weekly` | scheduled | ollieatncsc (awaiting-source stub; listing was blocked) |
+| `ncsc-ai-gateway-deception` | scheduled | ollieatncsc (NCSC weekly, wk 2026-12-27; harvested via RSS) |
 
 Every pack ships as `Status: draft`. See `docs/CONTRIBUTING.md` before promoting one.

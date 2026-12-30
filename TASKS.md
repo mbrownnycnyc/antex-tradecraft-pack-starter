@@ -10,8 +10,9 @@ Track production steps here (repo convention). One section per run.
   - [x] `aspnet-iis-nemesiis-deception` (one-shot: Microsoft + ThreatLocker NemesIIS CVE-2026-142748)
   - [x] `okta-agent-identity-abuse` (scheduled: DOGESEC - agent Okta/identity abuse)
   - [x] `stix-feed-deception` (feed: samples/stix-bundle.example.json)
-  - [x] `ncsc-cyberdefense-weekly` (scheduled: ollieatncsc) - AWAITING-SOURCE stub (listing blocked)
-- [x] Record ledger entries (produced, parked, fetch-blocked).
+  - [x] `ncsc-ai-gateway-deception` (scheduled: ollieatncsc wk 2026-12-27; harvested via RSS after
+        the profile listing was blocked - the degraded-harvest remedy worked)
+- [x] Record ledger entries (produced, parked, fetch-blocked-then-resolved).
 
 ## Review queue (human, before promotion into the ANTEX product)
 
@@ -19,4 +20,5 @@ Track production steps here (repo convention). One section per run.
       allowlisted scanner; confirm honey web.config values are generic.
 - [ ] `okta-agent-identity-abuse` - confirm honey IdP users cannot collide with real directory users.
 - [ ] `stix-feed-deception` - confirm indicators become match material only, never any action on a caller.
-- [ ] `ncsc-cyberdefense-weekly` - replace the stub once a harvestable post URL / RSS item is available.
+- [ ] `ncsc-ai-gateway-deception` - confirm the decoy IMDS honey creds are generic and shadow-only,
+      and that a genuine /v1/models client is verdict-gated (never deceived).

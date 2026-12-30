@@ -1,0 +1,19 @@
+{
+  "pack": "ncsc-ai-gateway-deception",
+  "framework": "MITRE Engage v1.0",
+  "source": "CTO at NCSC - Cyber Defence Analysis, week ending 2026-12-27 (harvested via RSS; cited)",
+  "generated": "2026-12-29",
+  "status": "draft",
+  "note": "Engage activities this pack contributes (partial or full). Activities not listed are 'none' for this pack.",
+  "activities": [
+    { "id": "SAC0004", "name": "Cyber Threat Intelligence", "coverage": "full", "techniques": ["G7"], "mechanism": "AI-gateway probe interactions feed the attacker profile and CTI" },
+    { "id": "SAC0009", "name": "Threat Model", "coverage": "full", "techniques": ["G7"], "mechanism": "threat model drives which gateway lures to plant" },
+    { "id": "EAC0001", "name": "API Monitoring", "coverage": "full", "techniques": ["G2"], "mechanism": "decoy LiteLLM/MCP endpoints log every API probe" },
+    { "id": "EAC0003", "name": "System Activity Monitoring", "coverage": "full", "techniques": ["G5"], "mechanism": "emulated env-dump execution recorded with a rule key" },
+    { "id": "EAC0005", "name": "Lures", "coverage": "full", "techniques": ["G1", "G2", "G3", "G4"], "mechanism": "honey /.git/config and /.env, decoy gateway, decoy IMDS creds, honey key-management token" },
+    { "id": "EAC0006", "name": "Application Diversity", "coverage": "full", "techniques": ["G2"], "mechanism": "decoy AI-gateway application surface distinct from the real app" },
+    { "id": "EAC0011", "name": "Pocket Litter", "coverage": "full", "techniques": ["G1"], "mechanism": "seeded decoy .git/config and .env on the shadow" },
+    { "id": "EAC0013", "name": "Malware Detonation", "coverage": "partial", "techniques": ["G5"], "mechanism": "injected payload captured byte-for-byte; detonation handed to an operator sandbox" },
+    { "id": "EAC0023", "name": "Introduced Vulnerabilities", "coverage": "full", "techniques": ["G3", "G6"], "mechanism": "decoy SSRF-to-IMDS path and decoy SQLi-in-Authorization that work only on the shadow" }
+  ]
+}
