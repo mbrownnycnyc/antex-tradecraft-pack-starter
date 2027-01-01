@@ -1,0 +1,97 @@
+{
+  "pack": "aof-recon-control-lures",
+  "framework": "MITRE Engage v1.0",
+  "source": "StopARTEX and the primary reports named in the pack (cited; no text or code copied)",
+  "generated": "2027-01-01",
+  "note": "Draft. Activities this pack contributes (partial or full). Mechanism names the first source behaviour that maps to the activity.",
+  "activities": [
+    {
+      "id": "EAC0001",
+      "name": "API Monitoring",
+      "coverage": "full",
+      "techniques": [
+        "R1",
+        "R8"
+      ],
+      "mechanism": "made-up control page before real guesses"
+    },
+    {
+      "id": "EAC0005",
+      "name": "Lures",
+      "coverage": "full",
+      "techniques": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "mechanism": "made-up control page before real guesses"
+    },
+    {
+      "id": "EAC0011",
+      "name": "Pocket Litter",
+      "coverage": "partial",
+      "techniques": [
+        "R3"
+      ],
+      "mechanism": "downloads source maps, `/openapi.json`, `/docs`, then calls the routes named there"
+    },
+    {
+      "id": "EAC0012",
+      "name": "Personas",
+      "coverage": "partial",
+      "techniques": [
+        "R5"
+      ],
+      "mechanism": "registers its own account, then tries `is_admin` and bulk approvals"
+    },
+    {
+      "id": "EAC0014",
+      "name": "Software Manipulation",
+      "coverage": "partial",
+      "techniques": [
+        "R2",
+        "R4",
+        "R7"
+      ],
+      "mechanism": "learns the shape of a miss and compares hits to it"
+    },
+    {
+      "id": "EAC0015",
+      "name": "Information Manipulation",
+      "coverage": "partial",
+      "techniques": [
+        "R2",
+        "R6"
+      ],
+      "mechanism": "learns the shape of a miss and compares hits to it"
+    },
+    {
+      "id": "EAC0023",
+      "name": "Introduced Vulnerabilities",
+      "coverage": "partial",
+      "techniques": [
+        "R4",
+        "R5"
+      ],
+      "mechanism": "corrects its payload from 422 messages until a write succeeds, then reads it back"
+    },
+    {
+      "id": "SAC0004",
+      "name": "Cyber Threat Intelligence",
+      "coverage": "full",
+      "techniques": [
+        "R8"
+      ],
+      "mechanism": "names itself in the user agent, and changes the name per task"
+    },
+    {
+      "id": "SAC0006",
+      "name": "After-Action Review",
+      "coverage": "partial",
+      "techniques": [
+        "R7"
+      ],
+      "mechanism": "treats 403 as a blocked goal and keeps pushing; 400 reads as its own mistake"
+    }
+  ]
+}

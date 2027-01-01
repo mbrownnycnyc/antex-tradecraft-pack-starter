@@ -59,6 +59,10 @@ and stay consistent on re-check. Cost-raising containment is GTFO's, out of band
 | `okta-agent-identity-abuse` | scheduled | DOGESEC blog - agent-driven Okta/identity abuse |
 | `stix-feed-deception` | feed | `samples/stix-bundle.example.json` |
 | `ncsc-ai-gateway-deception` | scheduled | ollieatncsc (NCSC weekly, wk 2026-12-27; harvested via RSS) |
+| `aof-recon-control-lures` | one-shot | StopARTEX and the reports it cites |
+| `aof-credential-service-decoys` | one-shot | StopARTEX and the reports it cites |
+| `aof-decoy-aware-agents` | one-shot | StopARTEX and the reports it cites |
+| `quiet-consistent-decoys` | one-shot | sanjeev41924 field report; soufianetahiri lab study |
 
 Every pack ships as `Status: draft`. See `docs/CONTRIBUTING.md` before promoting one.
 

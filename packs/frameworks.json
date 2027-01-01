@@ -1,0 +1,287 @@
+{
+ "note": "Supports, not satisfies. See FRAMEWORKS.md.",
+ "packs": {
+  "aspnet-iis-nemesiis-deception": {
+   "attack": [
+    "T1190",
+    "T1505.003",
+    "T1552.001"
+   ],
+   "d3fend": [
+    "D3-DNR",
+    "D3-DUC"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "okta-agent-identity-abuse": {
+   "attack": [
+    "T1078",
+    "T1528"
+   ],
+   "d3fend": [
+    "D3-DP",
+    "D3-DUC",
+    "D3-DST"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "stix-feed-deception": {
+   "attack": [
+    "T1190",
+    "T1505.003"
+   ],
+   "d3fend": [
+    "D3-DNR"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "ncsc-ai-gateway-deception": {
+   "attack": [
+    "T1190",
+    "T1552.001",
+    "T1552.005"
+   ],
+   "d3fend": [
+    "D3-DNR",
+    "D3-DUC"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "aof-recon-control-lures": {
+   "attack": [
+    "T1595.003",
+    "T1592"
+   ],
+   "d3fend": [
+    "D3-DNR",
+    "D3-CSPP"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "aof-credential-service-decoys": {
+   "attack": [
+    "T1552.001",
+    "T1078",
+    "T1110"
+   ],
+   "d3fend": [
+    "D3-DUC",
+    "D3-DNR"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "aof-decoy-aware-agents": {
+   "attack": [
+    "T1497"
+   ],
+   "d3fend": [
+    "D3-DE",
+    "D3-DNR"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  },
+  "quiet-consistent-decoys": {
+   "attack": [
+    "T1595.003",
+    "T1497"
+   ],
+   "d3fend": [
+    "D3-DNR",
+    "D3-ITF"
+   ],
+   "aws_waf": [
+    "SEC05-BP03",
+    "SEC05-BP04",
+    "SEC04-BP03"
+   ],
+   "azure_waf": [
+    "SE:06",
+    "SE:10"
+   ],
+   "gcp_waf": [
+    "preemptive-cyber-defense"
+   ],
+   "mcsb": [
+    "LT-1",
+    "NS-6"
+   ],
+   "cis": [
+    "13.3",
+    "13.10"
+   ],
+   "nydfs": [
+    "500.2(b)(2)",
+    "500.2(b)(3)",
+    "500.14(a)(2)"
+   ]
+  }
+ }
+}

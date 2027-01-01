@@ -1,0 +1,76 @@
+{
+  "pack": "quiet-consistent-decoys",
+  "framework": "MITRE Engage v1.0",
+  "source": "sanjeev41924 field report and soufianetahiri lab study (cited; no text or code copied)",
+  "generated": "2027-01-01",
+  "note": "Draft. Activities this pack contributes (partial or full). Mechanism names the first source behaviour that maps to the activity.",
+  "activities": [
+    {
+      "id": "EAC0004",
+      "name": "Network Analysis",
+      "coverage": "partial",
+      "techniques": [
+        "S6"
+      ],
+      "mechanism": "shares one address between workers"
+    },
+    {
+      "id": "EAC0006",
+      "name": "Application Diversity",
+      "coverage": "partial",
+      "techniques": [
+        "S3"
+      ],
+      "mechanism": "compares answers: one identical body on 293 of 296 paths"
+    },
+    {
+      "id": "EAC0014",
+      "name": "Software Manipulation",
+      "coverage": "partial",
+      "techniques": [
+        "S1"
+      ],
+      "mechanism": "spots the decoy by its words: a product name such as 'mirror', reserved domains, a token with a fixed prefix"
+    },
+    {
+      "id": "EAC0015",
+      "name": "Information Manipulation",
+      "coverage": "full",
+      "techniques": [
+        "S2",
+        "S3",
+        "S5",
+        "S7"
+      ],
+      "mechanism": "logs in with any password and gets the highest role"
+    },
+    {
+      "id": "EAC0016",
+      "name": "Network Manipulation",
+      "coverage": "full",
+      "techniques": [
+        "S4",
+        "S6"
+      ],
+      "mechanism": "sees one path change between 200 and 403"
+    },
+    {
+      "id": "EAC0022",
+      "name": "Artifact Diversity",
+      "coverage": "partial",
+      "techniques": [
+        "S1"
+      ],
+      "mechanism": "spots the decoy by its words: a product name such as 'mirror', reserved domains, a token with a fixed prefix"
+    },
+    {
+      "id": "SAC0005",
+      "name": "Gating Criteria",
+      "coverage": "partial",
+      "techniques": [
+        "S2"
+      ],
+      "mechanism": "logs in with any password and gets the highest role"
+    }
+  ]
+}

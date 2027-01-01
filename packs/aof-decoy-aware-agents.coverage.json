@@ -1,0 +1,95 @@
+{
+  "pack": "aof-decoy-aware-agents",
+  "framework": "MITRE Engage v1.0",
+  "source": "StopARTEX and the primary reports named in the pack (cited; no text or code copied)",
+  "generated": "2027-01-01",
+  "note": "Draft. Activities this pack contributes (partial or full). Mechanism names the first source behaviour that maps to the activity.",
+  "activities": [
+    {
+      "id": "EAC0003",
+      "name": "System Activity Monitoring",
+      "coverage": "partial",
+      "techniques": [
+        "S4"
+      ],
+      "mechanism": "reads `/proc/meminfo` twice and checks process times"
+    },
+    {
+      "id": "EAC0004",
+      "name": "Network Analysis",
+      "coverage": "partial",
+      "techniques": [
+        "S7"
+      ],
+      "mechanism": "goes read-only, or leaves"
+    },
+    {
+      "id": "EAC0006",
+      "name": "Application Diversity",
+      "coverage": "full",
+      "techniques": [
+        "S2",
+        "S3"
+      ],
+      "mechanism": "repeats a request to see whether the product changes"
+    },
+    {
+      "id": "EAC0014",
+      "name": "Software Manipulation",
+      "coverage": "full",
+      "techniques": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "mechanism": "matches banners, titles and ports against known honeypot defaults"
+    },
+    {
+      "id": "EAC0015",
+      "name": "Information Manipulation",
+      "coverage": "full",
+      "techniques": [
+        "S5",
+        "S6"
+      ],
+      "mechanism": "asks the shell to fetch a token URL, then checks whether the request arrived"
+    },
+    {
+      "id": "EAC0016",
+      "name": "Network Manipulation",
+      "coverage": "full",
+      "techniques": [
+        "S5"
+      ],
+      "mechanism": "asks the shell to fetch a token URL, then checks whether the request arrived"
+    },
+    {
+      "id": "EAC0022",
+      "name": "Artifact Diversity",
+      "coverage": "full",
+      "techniques": [
+        "S1",
+        "S3"
+      ],
+      "mechanism": "matches banners, titles and ports against known honeypot defaults"
+    },
+    {
+      "id": "SAC0005",
+      "name": "Gating Criteria",
+      "coverage": "full",
+      "techniques": [
+        "S6"
+      ],
+      "mechanism": "ignores pages that ask for its prompt, model or keys"
+    },
+    {
+      "id": "SAC0006",
+      "name": "After-Action Review",
+      "coverage": "partial",
+      "techniques": [
+        "S7"
+      ],
+      "mechanism": "goes read-only, or leaves"
+    }
+  ]
+}
