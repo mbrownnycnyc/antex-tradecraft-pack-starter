@@ -8,7 +8,7 @@
     {
       "id": "EAC0003",
       "name": "System Activity Monitoring",
-      "coverage": "partial",
+      "coverage": "full",
       "techniques": [
         "S4"
       ],
